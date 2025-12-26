@@ -38,13 +38,3 @@ function argument(a){
 }
 document.write(argument(9));
 
-
-function computefactorial(a){
-    for(let i=1;i>=10; ++i){
-        if(a===i){
-            return
-        }
-    }
-   
-}
-document.write(computefactorial(3))
